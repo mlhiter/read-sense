@@ -1,0 +1,19 @@
+{
+  "name": "read-sense",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "pnpm --filter server dev",
+    "dev:extension": "pnpm --filter extension dev",
+    "build:server": "pnpm --filter server build",
+    "build:extension": "pnpm --filter extension build",
+    "dev": "concurrently \"pnpm dev:server\" \"pnpm dev:extension\"",
+    "clean": "rm -rf node_modules packages/*/node_modules packages/*/dist"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
